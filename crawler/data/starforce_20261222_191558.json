@@ -1,0 +1,1451 @@
+{
+  "crawled_at": "2026-12-22 19:15:58",
+  "page_url": "https://now.nexon.com/service/maplestory?page=562d346f-f2c9-4425-bb08-12680e165251",
+  "tables_metadata": [],
+  "prob_data": [
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTeTtxHObEbhOJ-2XnFO7qcTzyWIkCRMUgn5UVFquzao7X3JF0tm&trialid=AWHKTTcBR9-fxRuOIB9rOr71wQ69SrRaKxsZYfAAfSI2PN8FRchmfyUd&probtableid=AWHKTTcvf-zYj6vjuHcUKx7kRirghkqTWvAlOiucjqqnjfO_Ed51XCdzoevqpEX_",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "0성",
+              "trialresult_name": "성공",
+              "prob": "99.7500%",
+              "custom_columns": {},
+              "count": 1471219,
+              "realprob": "99.7539%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "0성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "0.2500%",
+              "custom_columns": {},
+              "count": 3630,
+              "realprob": "0.2461%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:39"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTe_CQBEay-bPQEcyamZff-Ysw-MLXIe0dywSj_KGzosansrWXB-&trialid=AWHKTTcJ224Lv4hLDKrBhJQ6S7PgFTyEv4xp7V6-lK_sJzMCgFLtB-lt&probtableid=AWHKTTcJh1kheksiUShsUDkwxloj8JiXJL9zkVIU_TuS78UuSIS_ilgMjYPXqxAS",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "1성",
+              "trialresult_name": "성공",
+              "prob": "94.5000%",
+              "custom_columns": {},
+              "count": 1461156,
+              "realprob": "94.4904%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "1성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "5.5000%",
+              "custom_columns": {},
+              "count": 85198,
+              "realprob": "5.5096%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:39"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTejKoHG8MG7t5eTEZtV2EteL9gwA8zBCz1FBoaJQJHYnTOkbod2&trialid=AWHKTTeOWJw1VGn6y13MXeHvmYDmq5xy9s8hl3YgxSMoKpNL03NXhG_C&probtableid=AWHKTTc4MIDbcENJWp_iOao6ZNYTpUOGU5pb_qv2XK5-hATAkW90k5Je3fOVqvKG",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "2성",
+              "trialresult_name": "성공",
+              "prob": "89.2500%",
+              "custom_columns": {},
+              "count": 1456305,
+              "realprob": "89.2797%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "2성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "10.7500%",
+              "custom_columns": {},
+              "count": 174867,
+              "realprob": "10.7203%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:40"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTd3CETSGCs4OSuqaownemj6AcJfTIBsBU2gpYBE-WLg49OWqHfe&trialid=AWHKTTfZR0Z0EJwLlZYO8d5ciOyQVfBC8Nqb_X-7Vd1StsdEkbWvPB0Y&probtableid=AWHKTTfdoBCjIxbWeSWj5z1FNJkLEk2LekY_g78-16Z6sFSaIP000EAt2ch-T6rD",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "3성",
+              "trialresult_name": "성공",
+              "prob": "89.2500%",
+              "custom_columns": {},
+              "count": 1452850,
+              "realprob": "89.2029%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "3성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "10.7500%",
+              "custom_columns": {},
+              "count": 175852,
+              "realprob": "10.7971%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:40"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTcZOwBFjKszOloF0aylfAD4e6LT3LEwqx39RmXXeIUUqRiKGZdm&trialid=AWHKTTcUQgbN6a2h_LmOYNPGgwllTAtiEseXV1NT2ghbHfzIpa_XLn7D&probtableid=AWHKTTd_22y5mw5brm5OkURo0bcAHhF0LwpX4ec68spysanCSWuVAWzHJXTfbLzz",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "4성",
+              "trialresult_name": "성공",
+              "prob": "84.0000%",
+              "custom_columns": {},
+              "count": 1449561,
+              "realprob": "83.9946%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "4성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "16.0000%",
+              "custom_columns": {},
+              "count": 276217,
+              "realprob": "16.0054%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:40"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTfIxT5wH8TtUJNkMSn5PCyGFrnitQixrjsy1kmmt07oXfhzA0ZF&trialid=AWHKTTeDt78vcZ2WcqHxwxJT7Ysyf21E8ggft3-61Cmbo0k4bJLW46bw&probtableid=AWHKTTeOpHmM4oa414yd-ioLZU5AX-F2rZErqC0BBUOrB9GmfyJwqM2KldZScBL5",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "5성",
+              "trialresult_name": "성공",
+              "prob": "78.7500%",
+              "custom_columns": {},
+              "count": 1169058,
+              "realprob": "78.7359%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "5성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "21.2500%",
+              "custom_columns": {},
+              "count": 315726,
+              "realprob": "21.2641%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:41"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTeRkKdTlBFcxeG3NsMpsVZlqDEkttrMqqwf5WDcXMSOei0JyCxU&trialid=AWHKTTc4S-UFRz5p4ghRkzcpxOC2hMcgWoDBaJdF5RnMUlmenICieW5V&probtableid=AWHKTTfuLdddWyAZHWiFAdoZ1NHS4ViDv4snRP0k9LLxEbgQhUC80n-jRRxigSDK",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "6성",
+              "trialresult_name": "성공",
+              "prob": "73.5000%",
+              "custom_columns": {},
+              "count": 1166099,
+              "realprob": "73.4639%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "6성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "26.5000%",
+              "custom_columns": {},
+              "count": 421209,
+              "realprob": "26.5361%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:41"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTfT6JJgI-x4PV9rRowP7byiJuohsganIPng1VYjrpluOA9_5iZQ&trialid=AWHKTTfVYw6ZeW8MZWIy1g4rtQT10oEea19hfKxxoMcouKPHcIvqPmjh&probtableid=AWHKTTdjOctY3jH2mVrHc_zarO8EQzykcg2v5_wryf3jx0kOy0t0FObKuSb03TsD",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "7성",
+              "trialresult_name": "성공",
+              "prob": "68.2500%",
+              "custom_columns": {},
+              "count": 1162892,
+              "realprob": "68.2378%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "7성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "31.7500%",
+              "custom_columns": {},
+              "count": 541283,
+              "realprob": "31.7622%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:41"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTdpXAv2S-gMgh7iP3asKF3HucT2ME2PIwuYPPW_079BZsHzg0Q3&trialid=AWHKTTcG6OuuVQEv2bk2FWrnNetoEHwUz57UOlFyVSyU7fhaUVv7SXAv&probtableid=AWHKTTfDyil_gQsdINnZIiIhOPO277DcpMZsjG7UMxFIXQeN5ttyNtM3AiMlfLO5",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "8성",
+              "trialresult_name": "성공",
+              "prob": "63.0000%",
+              "custom_columns": {},
+              "count": 354695,
+              "realprob": "62.9745%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "8성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "37.0000%",
+              "custom_columns": {},
+              "count": 208541,
+              "realprob": "37.0255%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:41"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTeBGK31eY47GZxr82-iMxJ8f5gxLpXBkH9R7otm5p6lptNFNQHY&trialid=AWHKTTforXmz4qbjelDMKu96T6mpSDoKCRR6O6ni7mVR-D2yQrSiPnyH&probtableid=AWHKTTdg_O-Eq5wKdE-RvtsO9DABqb8pAJA5-Ko8epN0u0u2CyW8eB9d1WQ_S1Lc",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "9성",
+              "trialresult_name": "성공",
+              "prob": "57.7500%",
+              "custom_columns": {},
+              "count": 354497,
+              "realprob": "57.8115%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "9성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "42.2500%",
+              "custom_columns": {},
+              "count": 258698,
+              "realprob": "42.1885%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:42"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTcLO_jLQsSV6x6TAyCFV363SFPtmjblA3MPMYuMrMrTE8k4kuvh&trialid=AWHKTTfebz7eBEa_m23n4gNIRp-I3_tg7HeiLZBdC_gZYxfv6_zpG9nY&probtableid=AWHKTTdgsjBqBptiyUr535ZanC5_sd7aNwEuzrsyeUiRoUtTVFxKeOgP5A4RGl_Xow%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "10성",
+              "trialresult_name": "성공",
+              "prob": "52.5000%",
+              "custom_columns": {},
+              "count": 208550,
+              "realprob": "52.5786%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "10성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "47.5000%",
+              "custom_columns": {},
+              "count": 188094,
+              "realprob": "47.4214%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:42"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTe0w5ocDjo0JDENZp5PwbQF_CoF0CyQ5i0Tdu4Y1Gpw9i5FYk_N&trialid=AWHKTTc_TxDBb3O6s_sGgT8BGcvc_3O5D-5JAADC1vgfDjabU-8VaPgW&probtableid=AWHKTTdQ58typm0mOQD5bj6_UganU1rIiZhPOsbat87l5MRngSrObq-mID4sxW1xQw%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "11성",
+              "trialresult_name": "성공",
+              "prob": "47.2500%",
+              "custom_columns": {},
+              "count": 195112,
+              "realprob": "47.2833%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "11성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "52.7500%",
+              "custom_columns": {},
+              "count": 217533,
+              "realprob": "52.7167%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:42"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTfaZ1eP9bc8Dwg_KY7F0Pz3MO5RvQWzPK3vpwhmqTh4gO2y6xF7&trialid=AWHKTTdulfgmbAGS6TK9yIGh7zQlBgkhYUG5IWKKCOqoUcKvlbS2IP0G&probtableid=AWHKTTehWT-HVk5sLOwva3wUBUR0jnvjYK8ECB8oUxdpG4aCvO7JFm6cF55aqEiIcA%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "12성",
+              "trialresult_name": "성공",
+              "prob": "42.0000%",
+              "custom_columns": {},
+              "count": 180218,
+              "realprob": "41.9432%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "12성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "58.0000%",
+              "custom_columns": {},
+              "count": 249454,
+              "realprob": "58.0568%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:42"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTftoYt2P59SbVE_uEaMz3M1KhihVfDXUdQkXfdeM2zuvLRvVM7m&trialid=AWHKTTc-8kYc6E0da5wCve846n4nsG8aM3geGzO7A5c0kKLAwxyyGGx6&probtableid=AWHKTTd0ybupzalfeHCvkSnuG7XORcM4w0wkUPns1RMCYfaHLW4As2HdAY00E2lb4w%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "13성",
+              "trialresult_name": "성공",
+              "prob": "36.7500%",
+              "custom_columns": {},
+              "count": 171940,
+              "realprob": "36.8091%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "13성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "63.2500%",
+              "custom_columns": {},
+              "count": 295173,
+              "realprob": "63.1909%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:43"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTfF3TaGRIm3veBiOK3umFqOWlDIevRRWDwDGe_Jxs_azEVsVx5k&trialid=AWHKTTePve8BNNsSYOuHYXOnROHAX3XQaQxXQ13gAR0CRbuLcomR3ywU&probtableid=AWHKTTeutnpCick2mFmC-SToneVIvkZj5ymBAXveyZEMzhn8YMQ2qaTJiNoQ6tGeJQ%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "14성",
+              "trialresult_name": "성공",
+              "prob": "31.5000%",
+              "custom_columns": {},
+              "count": 164606,
+              "realprob": "31.5088%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "14성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "68.5000%",
+              "custom_columns": {},
+              "count": 357806,
+              "realprob": "68.4912%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:43"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTe8dkDKlvJRGzTg-mzpixbzQYHnq6OFnvCoHWW1u1mriPxELwET&trialid=AWHKTTdPA0wPEcZvhtGpJVveuHgXMFdm_HuL8njwHARZDZIhamD9QEb9&probtableid=AWHKTTdE4sPIDzvCI0POdER3UmJRB2WCHFTX-oCJ2QQeEaP203WwvmbBcMqNY2A-GA%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "15성",
+              "trialresult_name": "성공",
+              "prob": "31.5000%",
+              "custom_columns": {},
+              "count": 125978,
+              "realprob": "31.3969%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "15성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "66.4450%",
+              "custom_columns": {},
+              "count": 266830,
+              "realprob": "66.5008%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "15성",
+              "trialresult_name": "파괴",
+              "prob": "2.0550%",
+              "custom_columns": {},
+              "count": 8435,
+              "realprob": "2.1022%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:43"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTcg7eFKPdk2MvAyI-vpqFetIjo7Z2cmSjaWpwjqgjLuFKeSKicy&trialid=AWHKTTczFveaUDSIHlLd2gSmDa0U4Y_Zky3wHVVurkQDJVp8isxSKbL9&probtableid=AWHKTTcnWMrOn2gzxRzfOU2FOB2RlklijDKojDHCDblZL8ubiuH7isfXJSKTwINEfg%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "16성",
+              "trialresult_name": "성공",
+              "prob": "31.5000%",
+              "custom_columns": {},
+              "count": 116131,
+              "realprob": "31.4342%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "16성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "66.4450%",
+              "custom_columns": {},
+              "count": 245697,
+              "realprob": "66.5049%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "16성",
+              "trialresult_name": "파괴",
+              "prob": "2.0550%",
+              "custom_columns": {},
+              "count": 7614,
+              "realprob": "2.0609%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:43"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTfg1YWRn9vftyVZp1Uz7C7uOJtaHM-cuGbyE_GuZRnkSZBEkpiC&trialid=AWHKTTdXi_yy8C_rgppF4khDFgHPqZ5YOZgBlMUjmAjQzqLeJE6-Qekr&probtableid=AWHKTTc9WLg34g9EHTuXDwI0PoqkfFjoO61EYQ2K0gTzDCSJ3c1rERDKdil9edK3-w%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "17성",
+              "trialresult_name": "성공",
+              "prob": "15.7500%",
+              "custom_columns": {},
+              "count": 59207,
+              "realprob": "15.6758%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "17성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "77.5100%",
+              "custom_columns": {},
+              "count": 293058,
+              "realprob": "77.5910%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "17성",
+              "trialresult_name": "파괴",
+              "prob": "6.7400%",
+              "custom_columns": {},
+              "count": 25431,
+              "realprob": "6.7332%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:44"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTf05xM8iwkVOQB8psiJPe2CYCPwCUs-oywcTRA0oMZDEov7726q&trialid=AWHKTTe9ZQB9gYJosxs9DdkwAB2S3emZTdP6AA2CEWXL8BW-uytSoUMr&probtableid=AWHKTTe270U9WG9rPLVsqxkOdSx47jh7G3QwxbK7CdBmsauE1MDasdT-YV_q2NlBeQ%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "18성",
+              "trialresult_name": "성공",
+              "prob": "15.7500%",
+              "custom_columns": {},
+              "count": 9760,
+              "realprob": "15.8725%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "18성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "77.5100%",
+              "custom_columns": {},
+              "count": 47591,
+              "realprob": "77.3963%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "18성",
+              "trialresult_name": "파괴",
+              "prob": "6.7400%",
+              "custom_columns": {},
+              "count": 4139,
+              "realprob": "6.7312%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:44"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTfpprZLO44LC0hPWnPPOVwP4EiaXwFbqPcf1cvSLIMzrYN9E9v3&trialid=AWHKTTfpvNNCP9CfXVw0MnozBAzXtgyAClVIvsqsX0s-SwFzK_ZzKqjk&probtableid=AWHKTTck2kQri_oQFxyVei5E9W8G6bABgLQXkvPvUQRClNoEh93iyeevX7nGELwwmg%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "19성",
+              "trialresult_name": "성공",
+              "prob": "15.7500%",
+              "custom_columns": {},
+              "count": 6098,
+              "realprob": "15.7844%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "19성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "75.8250%",
+              "custom_columns": {},
+              "count": 29233,
+              "realprob": "75.6685%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "19성",
+              "trialresult_name": "파괴",
+              "prob": "8.4250%",
+              "custom_columns": {},
+              "count": 3302,
+              "realprob": "8.5471%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:44"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTe91SFmt8hoLyTzvEB0pN0kWfei6e6gEBA8zjQk3ge8__CaM8yV&trialid=AWHKTTeVrko83aAgIhRM-pI35i8QTzinaa01Q-HHhuF6JHGMwjNTCAeX&probtableid=AWHKTTdy7GVzVK3ImW6fl0pstFlePiXFWV8k6G_p3330dscuV5-PaEuIKbZJaYpJ5A%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "20성",
+              "trialresult_name": "성공",
+              "prob": "31.5000%",
+              "custom_columns": {},
+              "count": 4472,
+              "realprob": "31.6602%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "20성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "58.2250%",
+              "custom_columns": {},
+              "count": 8237,
+              "realprob": "58.3150%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "20성",
+              "trialresult_name": "파괴",
+              "prob": "10.2750%",
+              "custom_columns": {},
+              "count": 1416,
+              "realprob": "10.0248%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:44"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTcU-sbE0e9nkK74344vYVmoK1cy0t5IoNvW_t8emY2jcBrELNxp&trialid=AWHKTTesVd1syJL3ctizAE3J4rDyWQMA69lnb6ALMeTDU-d0HJnWkF8G&probtableid=AWHKTTfck5SaCU4xwWyzjZ7RGYxUV6NRBsqtfAB-WYmDZgJLNrEpXlXb4ZuloLq0XQ%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "21성",
+              "trialresult_name": "성공",
+              "prob": "15.7500%",
+              "custom_columns": {},
+              "count": 1902,
+              "realprob": "15.9698%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "21성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "71.6125%",
+              "custom_columns": {},
+              "count": 8518,
+              "realprob": "71.5197%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "21성",
+              "trialresult_name": "파괴",
+              "prob": "12.6375%",
+              "custom_columns": {},
+              "count": 1490,
+              "realprob": "12.5105%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:45"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTcXjOTzGlngIijpF17a4HPKXMXMQTqYuMf51JGVUQ1ONnnrOZHo&trialid=AWHKTTfbYM88D_8F27R1UDdd3MBjvIyJ9d89NOe-yKpd5sQUSjC2N8T2&probtableid=AWHKTTctrQrvPWVdqMKcdfgf3lwOh5ew63aAAnOOOuyKdgbWcISyqf-uvoCjKpHIQw%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "22성",
+              "trialresult_name": "성공",
+              "prob": "15.7500%",
+              "custom_columns": {},
+              "count": 689,
+              "realprob": "16.2309%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "22성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "67.4000%",
+              "custom_columns": {},
+              "count": 2822,
+              "realprob": "66.4782%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "22성",
+              "trialresult_name": "파괴",
+              "prob": "16.8500%",
+              "custom_columns": {},
+              "count": 734,
+              "realprob": "17.2909%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:45"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTckP1Yr26PcznoNc2YuOq4PFldTBLIMazdV16lThNqsB3fsqEet&trialid=AWHKTTfi4KIOsgOzXBUlfrQYJX8JfxsO17lx6fNuQWA9ldTkS7qhilQA&probtableid=AWHKTTdSOdjtc9QwopmSVaJJ2EHIUOlh8L5IYc5e1p6Y2wXnCoMCaQPz8nrsodpvBw%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "23성",
+              "trialresult_name": "성공",
+              "prob": "10.5000%",
+              "custom_columns": {},
+              "count": 126,
+              "realprob": "10.4825%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "23성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "71.6000%",
+              "custom_columns": {},
+              "count": 858,
+              "realprob": "71.3810%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "23성",
+              "trialresult_name": "파괴",
+              "prob": "17.9000%",
+              "custom_columns": {},
+              "count": 218,
+              "realprob": "18.1364%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:45"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTckHn7JrYhqHlGLHSGjHmmzc5wnRXHZcLqkTc-D8-Ytm_GATTtm&trialid=AWHKTTcjMmJIm-6RNbjdHfChWL7yeclW5of4XgDl9apXwfktYWUGk0uU&probtableid=AWHKTTdwofPMJmr8nRRjydpYtxqlxrArdFkKU99D5YdLRHez8GDNV_ZWhJSPPjBRIg%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "24성",
+              "trialresult_name": "성공",
+              "prob": "10.5000%",
+              "custom_columns": {},
+              "count": 37,
+              "realprob": "9.9462%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "24성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "71.6000%",
+              "custom_columns": {},
+              "count": 264,
+              "realprob": "70.9677%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "24성",
+              "trialresult_name": "파괴",
+              "prob": "17.9000%",
+              "custom_columns": {},
+              "count": 71,
+              "realprob": "19.0860%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:45"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTeeo0bijYsEjyYD2Tq1wwoGbZuwiC_874Easn_Kv8ZAoAutdz6h&trialid=AWHKTTd5vn63d2P7iUp0on4wFAlQNsabocmtAzlX0BBGix1s04p2WkLO&probtableid=AWHKTTew4q8hUexwg6z3V35K38DAIlM-4NltxbgzAqR6NyV-UJd9FP5cund94Q8MRQ%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "25성",
+              "trialresult_name": "성공",
+              "prob": "10.5000%",
+              "custom_columns": {},
+              "count": 10,
+              "realprob": "12.9870%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "25성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "71.6000%",
+              "custom_columns": {},
+              "count": 61,
+              "realprob": "79.2208%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "25성",
+              "trialresult_name": "파괴",
+              "prob": "17.9000%",
+              "custom_columns": {},
+              "count": 6,
+              "realprob": "7.7922%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:46"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTdzZPhFYInodxCyOcSo0u933RSjmiDyZEulYsA3DZUdp9PRMRhg&trialid=AWHKTTdsALeg5t8scdK1FEGj7TJnKyxdIToHUSvNXbgyJ3Y9TgZ72CiI&probtableid=AWHKTTdzH7b3O9tbY4Cl1AF018mWx2whdrWC_nb2Ca14c7aT_pmCF3JI0haa3z9RvQ%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": false,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "26성",
+              "trialresult_name": "성공",
+              "prob": "7.3500%",
+              "custom_columns": {},
+              "count": 1,
+              "realprob": "2.5000%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "26성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "74.1200%",
+              "custom_columns": {},
+              "count": 32,
+              "realprob": "80.0000%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "26성",
+              "trialresult_name": "파괴",
+              "prob": "18.5300%",
+              "custom_columns": {},
+              "count": 7,
+              "realprob": "17.5000%",
+              "windowStart": null,
+              "windowEnd": "2026-12-22T18:00:00",
+              "updateDt": "2026-12-22T19:02:37",
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:46"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTeknNMrWF3xwFe4IvkBoaK0y3hdR9matNw_1eWQBwL_ZU5dSTRT&trialid=AWHKTTfgO2-cqSlwX_2VQoJVBVcILeYJU0YCVqy5ZrBHZD9XiYguksr2&probtableid=AWHKTTdlYaRif0yCd9lunm7Mg84mPC6Ou4m8tKdITiT22eUKqOl3Q1qch97sygzxHA%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": true,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "27성",
+              "trialresult_name": "성공",
+              "prob": "5.2500%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "27성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "75.8000%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "27성",
+              "trialresult_name": "파괴",
+              "prob": "18.9500%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:46"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTejzfRuUz5MsYJMB5DUcEgsqupgl_out3zRwJ-o03QEIG8mQFpB&trialid=AWHKTTfX21-8chCH_fGjIsbY7MO7UPcTvJsxJH8Kvs2gev2dXLFdhtDk&probtableid=AWHKTTfClusRly05i1zGBqCvictcVIu7-apcz20JSQf8CLmln_FF3803Xagmq-X08A%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": true,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "28성",
+              "trialresult_name": "성공",
+              "prob": "3.1500%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "28성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "77.4800%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "28성",
+              "trialresult_name": "파괴",
+              "prob": "19.3700%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:46"
+    },
+    {
+      "url": "https://orng-api.nexon.com/api/services/maplestory/pages/562d346f-f2c9-4425-bb08-12680e165251/sub-pages/2725c713-cd59-484a-a3c5-44eee6f60882/paragraphs/811eeaf9-c630-424f-91a6-64495c086336/probs?contentid=AWHKTTdDzR4g0YRlzmSekBvFJd1u21iXuqpLP-spMdeGSiPYKEsg57EN&trialid=AWHKTTf8GkGBYOK4UwMz_bIRwBzACpuhIvUeKtnAwDJqAJ-VsyH9gdff&probtableid=AWHKTTdCjpoeqIgUPHsRztnPfZWHTl5rHkm2Vecn-9ZBbDRIL_quakcEFmx1uKs_DQ%3D%3D",
+      "data": {
+        "code": 0,
+        "message": null,
+        "data": {
+          "trialresultMissing": true,
+          "probs": [
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "29성",
+              "trialresult_name": "성공",
+              "prob": "1.0500%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "29성",
+              "trialresult_name": "실패 (유지)",
+              "prob": "79.1600%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            },
+            {
+              "content_name": "스타포스",
+              "trialid_name": "스타포스 이벤트 미적용(파괴방지X)",
+              "probtable_name": "29성",
+              "trialresult_name": "파괴",
+              "prob": "19.7900%",
+              "custom_columns": {},
+              "count": 0,
+              "realprob": "0.0000%",
+              "windowStart": null,
+              "windowEnd": null,
+              "updateDt": null,
+              "showRealprobWarning": false
+            }
+          ]
+        }
+      },
+      "captured_at": "2026-12-22 19:15:47"
+    }
+  ],
+  "summary": {
+    "total_tables": 0,
+    "total_prob_responses": 30
+  }
+}
